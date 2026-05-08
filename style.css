@@ -1,0 +1,47 @@
+body{
+    background-color: rgb(39, 37, 37);
+}
+h1{
+    text-align: center;
+}
+.container{
+    background-color:white;
+    width: 360px;
+    padding: 30px;
+    margin: 60px auto;
+}
+.input{
+    width: 250px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 3px solid rgb(68, 134, 114)
+}
+
+button{
+    background-color: black;
+    color: white;
+    border-radius:5px;
+    border: none;
+    padding: 12px;
+    width: 60px;
+    cursor: pointer;
+}
+button:active{
+    background-color: aliceblue;
+    color: black;
+    border: 1px  transparent ;
+   
+}
+.text ul{
+    position: relative;
+   font-weight: 900;
+    width: 310px;
+    padding: 15px;
+   color: white;
+    background-color: rgb(18, 71, 51);
+}
+.text ul i{
+         position: absolute;
+         right: 15px;
+        cursor: pointer;
+}
